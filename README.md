@@ -122,4 +122,4 @@ Python prepares the data; Power BI does the business reporting. The export noteb
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle (CC BY-NC-SA 4.0). The raw data is not stored in this repo; the notebook downloads it.
 
 ---
-👤 **Oluwaseyi**: Community Manager & Business Development, building data and BI skills · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-o-601915b5/)
+👤 **Oluwaseyi Oshunwusi**: data analyst and full-stack developer in Lagos · [meetoluwaseyi.com](https://www.meetoluwaseyi.com) · [case study](https://www.meetoluwaseyi.com/work/olist-ecommerce-bi) · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-o-601915b5/)
