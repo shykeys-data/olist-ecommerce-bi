@@ -13,6 +13,7 @@ import data
 
 BLUE, RED, LIGHT = "#2E6FDB", "#C2410C", "#A9C4F5"
 REPO = "https://github.com/shykeys-data/olist-ecommerce-bi"
+SITE = "https://www.meetoluwaseyi.com"
 
 st.set_page_config(page_title="Olist E-Commerce BI", page_icon="📦", layout="wide")
 
@@ -55,6 +56,8 @@ cats = orders.loc[orders["order_status"] == "delivered", "main_category"].value_
 pick_cats = st.sidebar.multiselect("Product category", cats, placeholder="All categories")
 st.sidebar.caption("Jan 2017 – Aug 2018 is the complete period. Earlier and later months have very few orders.")
 st.sidebar.markdown(f"[📂 Code & notebooks]({REPO})")
+st.sidebar.markdown(f"Built by **Oluwaseyi Oshunwusi**, data analyst and full-stack developer in Lagos · "
+                    f"[meetoluwaseyi.com]({SITE}) · [Case study]({SITE}/work/olist-ecommerce-bi)")
 
 
 def apply_filters(df, cat_col):
@@ -74,7 +77,7 @@ delivered_items = fi[fi["order_status"] == "delivered"]
 # ---------------------------------------------------------------- header
 st.title("📦 Olist E-Commerce BI")
 st.caption("~100k real orders from Brazil's largest marketplace (2016–2018) · Python · pandas · Plotly · Streamlit · "
-           f"by Oluwaseyi ([@shykeys-data]({REPO}))")
+           f"by [Oluwaseyi Oshunwusi]({SITE}) · [code]({REPO})")
 
 if delivered.empty:
     st.warning("No delivered orders match these filters. Try widening them.")
@@ -222,4 +225,7 @@ the findings (Week 2.1), covering split orders, equal observation windows, cohor
 small-sample bias and reconciliation.
 
 **Code and notebooks:** [{REPO}]({REPO})
+
+**Built by:** Oluwaseyi Oshunwusi, data analyst and full-stack developer in Lagos.
+[Full case study]({SITE}/work/olist-ecommerce-bi) · [Work with me]({SITE}/data-analyst)
 """)
